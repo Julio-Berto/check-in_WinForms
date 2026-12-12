@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using check_in_WinForms.Forms;
 
 namespace check_in_WinForms
 {
@@ -20,6 +21,24 @@ namespace check_in_WinForms
         private void FrmPrincipal_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void cadastroToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmCadastro cadastro = new FrmCadastro();
+            cadastro.Show();
+        }
+
+        private void listagemToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmListagem listagem = new FrmListagem();
+            listagem.Show();
+        }
+
+        private void toolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            FrmCadastroMedico medico = new FrmCadastroMedico();
+            medico.Show();
         }
     }
 }
