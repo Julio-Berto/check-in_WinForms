@@ -1,8 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿
+using System;
 
 namespace check_in_WinForms.Models
 {
@@ -11,6 +8,8 @@ namespace check_in_WinForms.Models
         public int Codigo { get; set; }
 
         public int CodigoPaciente { get; set; }
+
+        public int CodigoMedico { get; set; }
 
         public string Especialidade { get; set; }
 

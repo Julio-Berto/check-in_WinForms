@@ -1,11 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿
+using System;
 using System.Windows.Forms;
 using check_in_WinForms.Forms;
 
@@ -23,56 +17,43 @@ namespace check_in_WinForms
 
         }
 
-        private void cadastroToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            FrmCadastro cadastro = new FrmCadastro();
-            cadastro.Show();
-        }
-
-        private void listagemToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            FrmListagem listagem = new FrmListagem();
-            listagem.Show();
-        }
-
-        private void toolStripMenuItem1_Click(object sender, EventArgs e)
-        {
-            FrmCadastroMedico medico = new FrmCadastroMedico();
-            medico.Show();
-        }
+        // Cadastro de pacientes
         private void cadastroToolStripMenuItem_Click(object sender, EventArgs e)
         {
             FrmCadastro formulario = new FrmCadastro();
-
             formulario.MdiParent = this;
-
             formulario.Show();
         }
 
+        // Listagem de pacientes
         private void listagemToolStripMenuItem_Click(object sender, EventArgs e)
         {
             FrmListagem formulario = new FrmListagem();
-
             formulario.MdiParent = this;
-
             formulario.Show();
         }
 
+        // Cadastro de médicos
+        private void toolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            FrmCadastroMedico formulario = new FrmCadastroMedico();
+            formulario.MdiParent = this;
+            formulario.Show();
+        }
+
+        // Sair do sistema
         private void sairToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Application.Exit();
         }
 
-        private void cadastroToolStripMenuItem_Click_1(object sender, EventArgs e)
+        private void checkInToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            FrmCadastro formulario = new FrmCadastro();
-            formulario.MdiParent = this;
-            formulario.Show();
-        }
+            FrmCheckIn form = new FrmCheckIn();
 
-        private void listagemToolStripMenuItem_Click_1(object sender, EventArgs e)
-        {
+            form.MdiParent = this;
 
+            form.Show();
         }
     }
 }
