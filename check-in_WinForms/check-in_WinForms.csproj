@@ -65,6 +65,12 @@
     <Compile Include="Forms\FrmCheckIn.Designer.cs">
       <DependentUpon>FrmCheckIn.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\FrmEditarCheckIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmEditarCheckIn.Designer.cs">
+      <DependentUpon>FrmEditarCheckIn.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\FrmListagem.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -102,6 +108,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\FrmCheckIn.resx">
       <DependentUpon>FrmCheckIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FrmEditarCheckIn.resx">
+      <DependentUpon>FrmEditarCheckIn.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\FrmListagem.resx">
       <DependentUpon>FrmListagem.cs</DependentUpon>

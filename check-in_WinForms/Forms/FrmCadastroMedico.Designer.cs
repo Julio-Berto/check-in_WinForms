@@ -45,57 +45,54 @@
             // 
             // txtCodigo
             // 
-            this.txtCodigo.Location = new System.Drawing.Point(26, 47);
-            this.txtCodigo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtCodigo.Location = new System.Drawing.Point(34, 57);
+            this.txtCodigo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtCodigo.Name = "txtCodigo";
-            this.txtCodigo.Size = new System.Drawing.Size(110, 20);
+            this.txtCodigo.Size = new System.Drawing.Size(145, 22);
             this.txtCodigo.TabIndex = 0;
             this.txtCodigo.Text = "Código  automatico";
             this.txtCodigo.TextChanged += new System.EventHandler(this.txtCodigo_TextChanged);
             // 
             // txtNome
             // 
-            this.txtNome.Location = new System.Drawing.Point(26, 84);
-            this.txtNome.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtNome.Location = new System.Drawing.Point(317, 57);
+            this.txtNome.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtNome.Name = "txtNome";
-            this.txtNome.Size = new System.Drawing.Size(136, 20);
+            this.txtNome.Size = new System.Drawing.Size(294, 22);
             this.txtNome.TabIndex = 1;
-            this.txtNome.Text = "Digite o nome completo";
             // 
             // txtCRM
             // 
-            this.txtCRM.Location = new System.Drawing.Point(26, 121);
-            this.txtCRM.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtCRM.Location = new System.Drawing.Point(34, 124);
+            this.txtCRM.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtCRM.Name = "txtCRM";
-            this.txtCRM.Size = new System.Drawing.Size(76, 20);
+            this.txtCRM.Size = new System.Drawing.Size(145, 22);
             this.txtCRM.TabIndex = 2;
-            this.txtCRM.Text = "Digite o CRM";
             // 
             // cmbEspecialidade
             // 
             this.cmbEspecialidade.FormattingEnabled = true;
-            this.cmbEspecialidade.Location = new System.Drawing.Point(26, 174);
-            this.cmbEspecialidade.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.cmbEspecialidade.Location = new System.Drawing.Point(317, 124);
+            this.cmbEspecialidade.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.cmbEspecialidade.Name = "cmbEspecialidade";
-            this.cmbEspecialidade.Size = new System.Drawing.Size(167, 21);
+            this.cmbEspecialidade.Size = new System.Drawing.Size(221, 24);
             this.cmbEspecialidade.TabIndex = 3;
             this.cmbEspecialidade.Text = "Selecione uma especialidade";
             // 
             // txtTelefone
             // 
-            this.txtTelefone.Location = new System.Drawing.Point(33, 212);
-            this.txtTelefone.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.txtTelefone.Location = new System.Drawing.Point(34, 189);
+            this.txtTelefone.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtTelefone.Name = "txtTelefone";
-            this.txtTelefone.Size = new System.Drawing.Size(92, 20);
+            this.txtTelefone.Size = new System.Drawing.Size(145, 22);
             this.txtTelefone.TabIndex = 4;
-            this.txtTelefone.Text = "Digite o telefone";
             // 
             // btnSalvar
             // 
-            this.btnSalvar.Location = new System.Drawing.Point(2, 365);
-            this.btnSalvar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnSalvar.Location = new System.Drawing.Point(3, 449);
+            this.btnSalvar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnSalvar.Name = "btnSalvar";
-            this.btnSalvar.Size = new System.Drawing.Size(515, 31);
+            this.btnSalvar.Size = new System.Drawing.Size(687, 38);
             this.btnSalvar.TabIndex = 5;
             this.btnSalvar.Text = "Salvar";
             this.btnSalvar.UseVisualStyleBackColor = true;
@@ -104,9 +101,10 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(23, 32);
+            this.label1.Location = new System.Drawing.Point(31, 39);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(40, 13);
+            this.label1.Size = new System.Drawing.Size(51, 16);
             this.label1.TabIndex = 6;
             this.label1.Text = "Código";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -114,27 +112,30 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(23, 69);
+            this.label2.Location = new System.Drawing.Point(314, 39);
+            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(87, 13);
+            this.label2.Size = new System.Drawing.Size(111, 16);
             this.label2.TabIndex = 7;
             this.label2.Text = "Nome do médico";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(28, 106);
+            this.label3.Location = new System.Drawing.Point(31, 106);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(31, 13);
+            this.label3.Size = new System.Drawing.Size(37, 16);
             this.label3.TabIndex = 8;
             this.label3.Text = "CRM";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(23, 159);
+            this.label4.Location = new System.Drawing.Point(314, 106);
+            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(73, 13);
+            this.label4.Size = new System.Drawing.Size(95, 16);
             this.label4.TabIndex = 9;
             this.label4.Text = "Especialidade";
             this.label4.Click += new System.EventHandler(this.label4_Click);
@@ -142,34 +143,37 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(23, 9);
+            this.label5.Location = new System.Drawing.Point(31, 11);
+            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(102, 13);
+            this.label5.Size = new System.Drawing.Size(129, 16);
             this.label5.TabIndex = 10;
             this.label5.Text = "Cadastro de Médico";
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(28, 197);
+            this.label6.Location = new System.Drawing.Point(31, 171);
+            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(49, 13);
+            this.label6.Size = new System.Drawing.Size(61, 16);
             this.label6.TabIndex = 11;
             this.label6.Text = "Telefone";
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(28, 287);
+            this.label7.Location = new System.Drawing.Point(37, 353);
+            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(0, 13);
+            this.label7.Size = new System.Drawing.Size(0, 16);
             this.label7.TabIndex = 12;
             // 
             // FrmCadastroMedico
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(533, 405);
+            this.ClientSize = new System.Drawing.Size(711, 490);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
@@ -183,7 +187,7 @@
             this.Controls.Add(this.txtCRM);
             this.Controls.Add(this.txtNome);
             this.Controls.Add(this.txtCodigo);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "FrmCadastroMedico";
             this.Text = "FrmCadastroMedico";
             this.ResumeLayout(false);
