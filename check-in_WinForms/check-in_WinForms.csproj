@@ -53,12 +53,6 @@
     <Compile Include="Forms\FrmCadastroMedico.Designer.cs">
       <DependentUpon>FrmCadastroMedico.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\FrmCadastroPaciente.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\FrmCadastroPaciente.Designer.cs">
-      <DependentUpon>FrmCadastroPaciente.cs</DependentUpon>
-    </Compile>
     <Compile Include="Forms\FrmCheckIn.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -99,12 +93,6 @@
     <Compile Include="Services\PacienteService.cs" />
     <EmbeddedResource Include="Forms\FrmCadastroMedico.resx">
       <DependentUpon>FrmCadastroMedico.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\FrmCadastroPaciente.aa-DJ.resx">
-      <DependentUpon>FrmCadastroPaciente.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\FrmCadastroPaciente.resx">
-      <DependentUpon>FrmCadastroPaciente.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\FrmCheckIn.resx">
       <DependentUpon>FrmCheckIn.cs</DependentUpon>
